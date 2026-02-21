@@ -2,6 +2,8 @@
 
 # Domain Model
 
+<img width="1903" height="1343" alt="345 Domain" src="https://github.com/user-attachments/assets/08b179e8-3670-45da-9964-9cd854c29825" />
+
 
 # ER Diagram
 
