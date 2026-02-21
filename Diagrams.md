@@ -12,7 +12,7 @@
 <img width="762" height="671" alt="UseCaseDiagramSOEN345 (1)" src="https://github.com/user-attachments/assets/24fb8174-9098-46ab-85bc-187d500048b2" />
 
 # Use Case Scenarios
----
+
 
 ## 1. Register
 
