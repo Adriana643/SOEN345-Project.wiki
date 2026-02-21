@@ -9,7 +9,7 @@
 
 
 # ER Diagram
-[SOEN345_ER_diagram.pdf](https://github.com/user-attachments/files/25455771/SOEN345_ER_diagram.pdf)
+![SOEN345_ER_diagram.pdf](https://github.com/user-attachments/files/25455771/SOEN345_ER_diagram.pdf)
 
 # Use Case Diagram
 ---
