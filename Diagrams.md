@@ -1,8 +1,10 @@
 # Class Diagram
+<img width="3333" height="1887" alt="Class Diagram 345" src="https://github.com/user-attachments/assets/b4faf2b1-2317-41b6-8e18-5cb39e3852eb" />
+
 
 # Domain Model
+<img width="1904" height="1343" alt="Domain Model 345" src="https://github.com/user-attachments/assets/b4ed5788-22bf-459d-929c-4a7d505d272b" />
 
-<img width="1903" height="1343" alt="345 Domain" src="https://github.com/user-attachments/assets/08b179e8-3670-45da-9964-9cd854c29825" />
 
 
 # ER Diagram
